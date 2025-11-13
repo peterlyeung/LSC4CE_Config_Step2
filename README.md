@@ -34,11 +34,10 @@ To set up this repository on GitHub:
 
 Click the button below to deploy this metadata to your Salesforce org using OAuth:
 
-<a href="https://githubsfdeploy.herokuapp.com?owner=peterlyeung&repo=LSC4CE_Config_Step1&ref=main">
 
-  <img alt="Deploy to Salesforce"
+<a href="https://githubsfdeploy.herokuapp.com?owner=peterlyeung&repo=LSC4CE_Config_Step2&ref=main">
 
-       src="https://raw.githubusercontent.com/afawcett/githubsfdeploy/master/deploy.png">
+  <img alt="Deploy to Salesforce" src="https://raw.githubusercontent.com/afawcett/githubsfdeploy/master/deploy.png">
 
 </a>
 
