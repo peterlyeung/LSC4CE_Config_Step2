@@ -25,22 +25,22 @@ To set up this repository on GitHub:
 
 3. Push to GitHub:
    ```bash
-   git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+   git remote add origin https://github.com/peterlyeung/LSC4CE_Config_Step1.git
    git branch -M main
    git push -u origin main
    ```
-
-4. Update the deploy button URL in this README by replacing:
-   - `YOUR_GITHUB_USERNAME` with your GitHub username
-   - `YOUR_REPO_NAME` with your repository name
 
 ## Deploy to Salesforce
 
 Click the button below to deploy this metadata to your Salesforce org using OAuth:
 
-[![Deploy to Salesforce](https://raw.githubusercontent.com/afawcett/githubsfdeploy/master/deploy.png)](https://githubsfdeploy.herokuapp.com/?owner=YOUR_GITHUB_USERNAME&repo=YOUR_REPO_NAME&ref=main)
+<a href="https://githubsfdeploy.herokuapp.com?owner=peterlyeung&repo=LSC4CE_Config_Step1&ref=main">
 
-**Note:** Replace `YOUR_GITHUB_USERNAME` and `YOUR_REPO_NAME` in the URL above with your actual GitHub username and repository name after you push this code to GitHub.
+  <img alt="Deploy to Salesforce"
+
+       src="https://raw.githubusercontent.com/afawcett/githubsfdeploy/master/deploy.png">
+
+</a>
 
 ### What happens when you click the button?
 
