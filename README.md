@@ -1,14 +1,13 @@
-# Life Science Cloud Configuration Records
+# Life Science Cloud Configuration Records - Step 2: Activation
 
-This repository contains Life Science Cloud configuration records (LifeSciConfigCategory and LifeSciConfigRecord) for deployment to Salesforce orgs.
+This repository contains Life Science Cloud configuration records (LifeSciConfigRecord) for deployment to Salesforce orgs. This is Step 2 of the deployment process, which focuses on activating configuration records.
 
 ## Contents
 
 This repository includes:
-- **LifeSciConfigCategory** metadata files
 - **LifeSciConfigRecord** metadata files with field values and assignments
 
-The records deployed from this repository will have `isActive` and `isOrgLevel` set to `false` by default.
+The records in this repository are configured for activation and deployment to your Salesforce org.
 
 ## GitHub Setup
 
@@ -25,7 +24,7 @@ To set up this repository on GitHub:
 
 3. Push to GitHub:
    ```bash
-   git remote add origin https://github.com/peterlyeung/LSC4CE_Config_Step1.git
+   git remote add origin https://github.com/peterlyeung/LSC4CE_Config_Step2.git
    git branch -M main
    git push -u origin main
    ```
@@ -53,7 +52,6 @@ If you prefer to deploy manually:
 
 1. Zip the following files and folders:
    - `package.xml`
-   - `lifeSciConfigCategories/` folder
    - `lifeSciConfigRecords/` folder
 
 2. Deploy using one of these methods:
@@ -82,13 +80,9 @@ This means a referenced entity is not accessible in your org. Check the DbSchema
 
 ```
 ├── package.xml
-├── lifeSciConfigCategories/
-│   ├── AccountSearchSettings.lifeSciConfigCategory
-│   ├── ApplicationSettings.lifeSciConfigCategory
-│   └── ...
 └── lifeSciConfigRecords/
     ├── ApplicationSettings_OrgLevel.lifeSciConfigRecord
     ├── DbSchema_Account.lifeSciConfigRecord
-    └── ...
+    └── ... (232 files total)
 ```
 
