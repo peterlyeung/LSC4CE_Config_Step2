@@ -1,0 +1,23 @@
+# Salesforce
+.sfdx/
+.sf/
+**/.DS_Store
+**/*.log
+**/node_modules/
+
+# IDE
+.vscode/
+.idea/
+.cursor/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Exclude source/original folders - only deploy the root level metadata
+lifeSciConfigRecord/
+lifeSciMetadataRecord/
+
